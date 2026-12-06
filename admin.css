@@ -1,0 +1,167 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: #f8f4ed;
+  color: #49382d;
+  padding: 30px;
+}
+
+#login-section {
+  max-width: 420px;
+  margin: 100px auto;
+  padding: 45px 35px;
+  background: #fffdf9;
+  text-align: center;
+  border: 1px solid #e7d9c6;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(73, 56, 45, 0.08);
+}
+
+h1 {
+  font-size: 32px;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+#login-section p {
+  color: #94785e;
+  margin-bottom: 25px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 13px;
+  margin: 10px 0;
+  border: 1px solid #dfd1c0;
+  border-radius: 6px;
+  background: #fffefa;
+  color: #49382d;
+  font-family: Arial, sans-serif;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+button {
+  padding: 12px 20px;
+  background: #72543e;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 8px 4px;
+}
+
+button:hover {
+  background: #94745a;
+}
+
+#login-form button {
+  width: 100%;
+  margin-top: 15px;
+}
+
+#dashboard-section {
+  max-width: 1100px;
+  margin: 20px auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #dfd1c0;
+}
+
+h2 {
+  margin: 35px 0 20px;
+  font-size: 25px;
+}
+
+#product-form {
+  background: #fffdf9;
+  padding: 25px;
+  margin: 25px 0;
+  border: 1px solid #e7d9c6;
+  border-radius: 10px;
+}
+
+#product-form h3 {
+  margin-bottom: 15px;
+}
+
+#product-form label {
+  display: block;
+  margin-top: 12px;
+}
+
+#admin-product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+  margin-top: 25px;
+}
+
+.admin-product-card {
+  background: #fffdf9;
+  padding: 15px;
+  border: 1px solid #e7d9c6;
+  border-radius: 10px;
+}
+
+.admin-product-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 7px;
+  margin-bottom: 12px;
+}
+
+.admin-product-card h3 {
+  margin-bottom: 8px;
+}
+
+.admin-product-card p {
+  margin: 7px 0;
+  color: #806c5b;
+  line-height: 1.5;
+}
+
+.admin-product-card button {
+  margin-left: 0;
+}
+
+#dashboard-message,
+#login-message {
+  margin-top: 15px;
+  color: #72543e;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 15px;
+  }
+
+  header {
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  h1 {
+    font-size: 25px;
+  }
+}
